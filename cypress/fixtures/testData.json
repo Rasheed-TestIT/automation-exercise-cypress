@@ -1,0 +1,21 @@
+{
+  "newUser": {
+    "name": "Alex Morgan",
+    "email": "alex.morgan.{{timestamp}}@testmail.com",
+    "password": "TestPass123!",
+    "title": "Mr",
+    "day": "15",
+    "month": "June",
+    "year": "1994",
+    "firstName": "Alex",
+    "lastName": "Morgan",
+    "company": "QA Practice",
+    "address": "4521 Maple Ridge Drive",
+    "address2": "Apt 3B",
+    "country": "United States",
+    "state": "Texas",
+    "city": "Austin",
+    "zipcode": "73301",
+    "mobileNumber": "5125550142"
+  }
+}
